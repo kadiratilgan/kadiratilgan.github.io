@@ -56,51 +56,56 @@ p,li{color:var(--ink)}
 .box{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:16px 18px;margin-top:14px}
 </style>
 <main class="wrap">
-
 <section id="s-tr" lang="tr">
   <div class="sum">
     <svg viewBox="0 0 88 88" aria-hidden="true"><rect x="14" y="38" width="60" height="44" rx="12" fill="#00a86b"/><path d="M28 40V28a16 16 0 0 1 32 0v12" fill="none" stroke="#00a86b" stroke-width="8" stroke-linecap="round"/><circle cx="44" cy="58" r="6" fill="#fff"/><rect x="41" y="60" width="6" height="12" rx="3" fill="#fff"/></svg>
     <ul><li>Hesap yok, kayıt yok</li><li>Reklam, analiz ve takip yok</li><li>Takvimin ve notların sadece senin iPhone'unda</li></ul>
   </div>
-
   <h2>Gizlilik Politikası</h2>
   <p class="muted">Son güncelleme: 6 Aralık 2026</p>
-  <p>Notendar, takvim ve not uygulamasıdır. Kişisel verilerini toplamaz, bir sunucuya göndermez ve satmaz. Bu sayfa, uygulamanın hangi bilgileri nasıl kullandığını açıklar.</p>
+  <p>Notendar bir takvim ve not uygulamasıdır. Notendar kişisel verilerini toplamaz, kendi sunucularına göndermez, satmaz ve kimseyle paylaşmaz. Bu politika, uygulamanın hangi bilgileri, nerede ve ne amaçla kullandığını açıklar.</p>
 
-  <h3>1. Verilerin nerede tutulur?</h3>
-  <p>Etkinliklerin, notların, eklerin, alanların ve ayarların yalnızca cihazında, iOS veri korumasıyla şifreli olarak saklanır. Kilitli notlar ve ekler ayrıca uygulama içinde AES-GCM ile şifrelenir. Notendar'ın bu verilere erişebileceği bir sunucusu yoktur.</p>
+  <h3>1. Sorumlu kişi</h3>
+  <p>Bu uygulamanın sorumlusu Kadir Atılgan'dır. E-posta: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a></p>
 
-  <h3>2. İzin istenen özellikler</h3>
-  <ul>
-    <li><b>Takvimler ve Anımsatıcılar:</b> iPhone takvimlerini Notendar'da göstermek ve dışa aktarmak için. Veriler cihazda kalır.</li>
-    <li><b>Kişiler:</b> Doğum günlerini göstermek için. Sadece ad ve doğum günü okunur, cihazda kalır.</li>
-    <li><b>Konum:</b> Yola çıkma süresi ve hava durumu için, yalnızca uygulama açıkken. Konum saklanmaz.</li>
-    <li><b>Mikrofon ve konuşma tanıma:</b> Sesli not ve sesle etkinlik ekleme için. Konuşma mümkün olduğunda cihaz üzerinde yazıya dökülür.</li>
-    <li><b>Kamera ve fotoğraflar:</b> Notlara belge taramak ve resim eklemek için.</li>
-    <li><b>Face ID:</b> Uygulamayı kilitlemek için. Yüz verisine Notendar erişmez; doğrulamayı iOS yapar.</li>
-  </ul>
+  <h3>2. Verilerin nerede saklanır</h3>
+  <p>Etkinliklerin, notların, ekler ve ses kayıtların, alanların, geri sayımların ve ayarların yalnızca kendi cihazında saklanır ve iOS veri koruması ile şifrelenir. Kilitli notlar ve ekler, uygulama içinde ayrıca AES-GCM ile şifrelenir. PIN kodun okunamaz bir özet (PBKDF2) olarak iOS Anahtar Zinciri'nde tutulur. Notendar'ın bu verilere erişebilen bir sunucusu yoktur.</p>
 
-  <h3>3. Apple hizmetleri</h3>
-  <p>Hava durumu açıksa, konumun ya da seçtiğin şehrin koordinatları tahmin almak için Apple WeatherKit'e gönderilir. Yol süresi hesaplanırken etkinlik adresi ve konumun Apple Haritalar'a gönderilir. Bu istekler Apple'ın gizlilik politikasına tabidir (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>). Notendar bu bilgileri saklamaz.</p>
+  <h3>3. İzinler ve kullanım amaçları</h3>
+  <p>Notendar bir izni ancak ilgili özelliği kullandığında ister. İzinleri istediğin an iPhone Ayarları'ndan geri alabilirsin.</p>
+  <ul><li><b>Takvimler ve Anımsatıcılar:</b> iPhone takvimlerini ve anımsatıcılarını Notendar'da göstermek, istediğinde etkinlikleri Apple Takvim'e eklemek için. Bu veriler cihazında kalır.</li><li><b>Kişiler:</b> Doğum günlerini göstermek için. Yalnızca ad ve doğum günü cihazında okunur.</li><li><b>Konum (yalnızca uygulama kullanılırken):</b> Yola çıkma zamanını ve hava durumunu hesaplamak için. Hava durumu için son konumun yalnızca cihazında saklanır.</li><li><b>Mikrofon ve konuşma tanıma:</b> Sesli notlar ve sesle etkinlik eklemek için. Konuşma her zaman cihaz üzerinde yazıya dökülür.</li><li><b>Kamera ve fotoğraflar:</b> Belge taramak ve notlara resim eklemek için.</li><li><b>Face ID:</b> Uygulamayı kilitlemek için. Doğrulamayı iOS yapar; Notendar yüz verilerine erişemez.</li><li><b>Bildirimler:</b> Hatırlatıcılar için. Bildirimler cihazında planlanır.</li></ul>
 
-  <h3>4. Satın almalar</h3>
-  <p>Notendar Pro aboneliği tamamen Apple App Store üzerinden işlenir. Ödeme bilgilerini Notendar görmez. Uygulama yalnızca Apple'dan aboneliğin etkin olup olmadığını öğrenir.</p>
+  <h3>4. Apple hizmetleri</h3>
+  <p>Bazı özellikler Apple hizmetlerini kullanır. Bu isteklere Apple'ın Gizlilik Politikası uygulanır (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>). Notendar bu bilgileri saklamaz.</p>
+  <ul><li><b>Apple WeatherKit:</b> Hava durumu açıksa, tahmin almak için konumunun ya da seçtiğin şehrin koordinatları Apple'a gönderilir.</li><li><b>Apple Haritalar:</b> Yola çıkma süresi ve adres önerileri için etkinlik adresi, arama metni ve konumun Apple'a gönderilir.</li><li><b>Apple Intelligence:</b> Destekleyen cihazlarda, yazarak etkinlik eklerken metin cihaz üzerinde işlenir.</li><li><b>Siri, widget'lar ve Canlı Etkinlikler:</b> Bu özellikler için gereken bilgiler yalnızca cihazında, uygulama ile widget'ları arasında paylaşılır.</li></ul>
 
-  <h3>5. Yedekler ve paylaşma</h3>
-  <p>Dışa aktarma ve şifreli yedek dosyaları yalnızca sen istediğinde oluşturulur ve senin seçtiğin yere kaydedilir. iPhone yedeklerin iOS ayarlarına göre Apple tarafından iCloud'a alınabilir.</p>
+  <h3>5. Satın almalar</h3>
+  <p>Notendar Pro aboneliği tamamen Apple App Store üzerinden işlenir. Notendar ödeme bilgilerini görmez; Apple'dan yalnızca aboneliğin etkin olup olmadığını öğrenir.</p>
 
-  <h3>6. Çocuklar</h3>
-  <p>Notendar kimseden, çocuklar dahil, kişisel veri toplamaz.</p>
+  <h3>6. Yedekler ve dışa aktarma</h3>
+  <p>Dışa aktarılan dosyalar ve şifreli yedekler yalnızca sen istediğinde oluşturulur ve senin seçtiğin yere kaydedilir. iPhone yedeklerin, iOS ayarlarına bağlı olarak Apple tarafından iCloud'da saklanabilir.</p>
 
-  <h3>7. Hakların ve iletişim</h3>
-  <p>Verilerin cihazında olduğu için onları uygulamadan ya da uygulamayı silerek istediğin an silebilirsin. Sorular için: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com)</p>
+  <h3>7. Takip ve reklam</h3>
+  <p>Notendar reklam göstermez, kullanımını analiz etmez, seni takip etmez ve üçüncü taraf analiz ya da reklam yazılımı içermez.</p>
+
+  <h3>8. Çocuklar</h3>
+  <p>Notendar, çocuklar dahil hiç kimseden kişisel veri toplamaz.</p>
+
+  <h3>9. Hakların</h3>
+  <p>Notendar senin hakkında hiçbir veri tutmadığından, verilerinin tamamı senin kontrolündedir. Onları istediğin an uygulamada ya da uygulamayı silerek silebilirsin. Veri koruma ile ilgili soruların için bize yazabilir ve yaşadığın ülkedeki veri koruma denetim makamına şikâyette bulunabilirsin.</p>
+
+  <h3>10. Değişiklikler</h3>
+  <p>Bu politikayı değiştirirsek, güncel hâlini bu sayfada yeni tarihle yayımlarız.</p>
+
+  <h3>11. İletişim</h3>
+  <p>Sorular ve istekler için: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com)</p>
 
   <h2>Destek</h2>
   <div class="box">
-    <p><b>Bize yaz:</b> katechie@gmx.com. Genellikle 2 iş günü içinde yanıt veririz.</p>
-    <p><b>Aboneliği yönetme veya iptal:</b> iPhone Ayarlar → adın → Abonelikler → Notendar Pro. Ya da uygulamada Alanlar → Pro → Aboneliği yönet.</p>
-    <p><b>Satın alma görünmüyor mu?</b> Pro ekranında "Satın alımları geri yükle"ye dokun.</p>
-    <p><b>Hava durumu gelmiyor mu?</b> Ayarlar → Hava durumu'nda konum iznini kontrol et ya da bir şehir seç.</p>
+    <p><b>Bize yaz:</b> <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com). Genellikle 2 iş günü içinde yanıt veririz.</p>
+    <p><b>Aboneliği yönetme veya iptal etme:</b> iPhone'da Ayarlar → adın → Abonelikler → Notendar Pro. Ya da uygulamada Alanlar → Pro → Aboneliği yönet.</p>
+    <p><b>Satın alman görünmüyor mu?</b> Pro ekranında “Satın alımları geri yükle”ye dokun.</p>
+    <p><b>Hava durumu gelmiyor mu?</b> Uygulamada Ayarlar → Hava durumu bölümünde konum iznini kontrol et ya da bir şehir seç.</p>
   </div>
 </section>
 
@@ -109,92 +114,104 @@ p,li{color:var(--ink)}
     <svg viewBox="0 0 88 88" aria-hidden="true"><rect x="14" y="38" width="60" height="44" rx="12" fill="#00a86b"/><path d="M28 40V28a16 16 0 0 1 32 0v12" fill="none" stroke="#00a86b" stroke-width="8" stroke-linecap="round"/><circle cx="44" cy="58" r="6" fill="#fff"/><rect x="41" y="60" width="6" height="12" rx="3" fill="#fff"/></svg>
     <ul><li>No account, no sign-up</li><li>No ads, analytics or tracking</li><li>Your calendar and notes stay on your iPhone</li></ul>
   </div>
-
   <h2>Privacy Policy</h2>
   <p class="muted">Last updated: December 6, 2026</p>
-  <p>Notendar is a calendar and notes app. It does not collect, transmit to its own servers, or sell personal data. This page explains how the app uses information.</p>
+  <p>Notendar is a calendar and notes app. Notendar does not collect your personal data, send it to its own servers, sell it or share it with anyone. This policy explains what information the app uses, where, and for what purpose.</p>
 
-  <h3>1. Where your data is stored</h3>
-  <p>Events, notes, attachments, spaces and settings are stored only on your device, protected by iOS data protection. Locked notes and attachments are additionally encrypted in the app with AES-GCM. Notendar operates no server that can access this data.</p>
+  <h3>1. Controller</h3>
+  <p>The controller for this app is Kadir Atılgan. Email: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a></p>
 
-  <h3>2. Permissions</h3>
-  <ul>
-    <li><b>Calendars and Reminders:</b> to show your iPhone calendars in Notendar and to export. Data stays on device.</li>
-    <li><b>Contacts:</b> to show birthdays. Only names and birthdays are read, on device.</li>
-    <li><b>Location:</b> for travel time and weather, only while the app is in use. Location is not stored.</li>
-    <li><b>Microphone and speech recognition:</b> for voice notes and adding events by voice; transcribed on device where supported.</li>
-    <li><b>Camera and photos:</b> to scan documents and attach images to notes.</li>
-    <li><b>Face ID:</b> to lock the app. Notendar never accesses face data; iOS performs the check.</li>
-  </ul>
+  <h3>2. Where your data is stored</h3>
+  <p>Your events, notes, attachments and voice recordings, spaces, countdowns and settings are stored only on your own device and encrypted by iOS data protection. Locked notes and attachments are additionally encrypted within the app using AES-GCM. Your PIN is kept in the iOS Keychain as an unreadable hash (PBKDF2). Notendar has no server that can access this data.</p>
 
-  <h3>3. Apple services</h3>
-  <p>If weather is turned on, your location or chosen city's coordinates are sent to Apple WeatherKit to retrieve forecasts. For travel time, the event address and your location are sent to Apple Maps. These requests are subject to Apple's privacy policy (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>). Notendar does not store them.</p>
+  <h3>3. Permissions and their purposes</h3>
+  <p>Notendar asks for a permission only when you use the related feature. You can withdraw any permission at any time in the iPhone Settings app.</p>
+  <ul><li><b>Calendars and Reminders:</b> to show your iPhone calendars and reminders in Notendar and, when you choose, to add events to Apple Calendar. This data stays on your device.</li><li><b>Contacts:</b> to show birthdays. Only names and birthdays are read, on your device.</li><li><b>Location (only while using the app):</b> to calculate when to leave and to show the weather. Your last location for the weather is stored only on your device.</li><li><b>Microphone and speech recognition:</b> for voice notes and adding events by voice. Speech is always transcribed on your device.</li><li><b>Camera and photos:</b> to scan documents and add images to notes.</li><li><b>Face ID:</b> to lock the app. iOS performs the check; Notendar cannot access face data.</li><li><b>Notifications:</b> for reminders. Notifications are scheduled on your device.</li></ul>
 
-  <h3>4. Purchases</h3>
-  <p>Notendar Pro subscriptions are processed entirely by the Apple App Store. Notendar never sees payment details; it only learns from Apple whether a subscription is active.</p>
+  <h3>4. Apple services</h3>
+  <p>Some features use Apple services. These requests are subject to Apple's Privacy Policy (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>). Notendar does not store this information.</p>
+  <ul><li><b>Apple WeatherKit:</b> if the weather is turned on, the coordinates of your location or of the city you chose are sent to Apple to retrieve forecasts.</li><li><b>Apple Maps:</b> for travel time and address suggestions, the event address, your search text and your location are sent to Apple.</li><li><b>Apple Intelligence:</b> on supported devices, text you type to add an event is processed on your device.</li><li><b>Siri, widgets and Live Activities:</b> the information these features need is shared only on your device, between the app and its widgets.</li></ul>
 
-  <h3>5. Backups and sharing</h3>
-  <p>Exports and encrypted backup files are created only when you ask, and saved where you choose. Your iPhone backups may be stored in iCloud by Apple according to your iOS settings.</p>
+  <h3>5. Purchases</h3>
+  <p>Notendar Pro subscriptions are processed entirely by the Apple App Store. Notendar never sees your payment details; it only learns from Apple whether your subscription is active.</p>
 
-  <h3>6. Children</h3>
+  <h3>6. Backups and export</h3>
+  <p>Exported files and encrypted backups are created only when you request them and are saved where you choose. Your iPhone backups may be stored in iCloud by Apple, depending on your iOS settings.</p>
+
+  <h3>7. Tracking and advertising</h3>
+  <p>Notendar shows no ads, does not analyze your usage, does not track you and contains no third-party analytics or advertising software.</p>
+
+  <h3>8. Children</h3>
   <p>Notendar does not collect personal data from anyone, including children.</p>
 
-  <h3>7. Your rights and contact</h3>
-  <p>Because your data lives on your device, you can delete it at any time in the app or by deleting the app. Questions: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com)</p>
+  <h3>9. Your rights</h3>
+  <p>Because Notendar holds no data about you, all of your data remains under your control. You can delete it at any time in the app or by deleting the app. You can write to us with any data protection questions, and you have the right to lodge a complaint with the data protection supervisory authority in your country.</p>
+
+  <h3>10. Changes</h3>
+  <p>If we change this policy, we will publish the updated version on this page with a new date.</p>
+
+  <h3>11. Contact</h3>
+  <p>For questions and requests: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com)</p>
 
   <h2>Support</h2>
   <div class="box">
-    <p><b>Email us:</b> katechie@gmx.com. We usually reply within 2 business days.</p>
-    <p><b>Manage or cancel your subscription:</b> iPhone Settings → your name → Subscriptions → Notendar Pro, or in the app: Alanlar (Spaces) → Pro → Aboneliği yönet.</p>
-    <p><b>Purchase not showing?</b> Tap "Satın alımları geri yükle" (Restore purchases) on the Pro screen.</p>
-    <p><b>No weather?</b> Check location permission in Ayarlar (Settings) → Hava durumu (Weather), or choose a city.</p>
+    <p><b>Email us:</b> <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com). We usually reply within 2 business days.</p>
+    <p><b>Manage or cancel your subscription:</b> on your iPhone, go to Settings → your name → Subscriptions → Notendar Pro, or in the app: Spaces → Pro → Manage subscription.</p>
+    <p><b>Purchase not showing?</b> Tap “Restore purchases” on the Pro screen.</p>
+    <p><b>No weather?</b> In the app, check the location permission under Settings → Weather, or choose a city.</p>
   </div>
 </section>
 
 <section id="s-de" lang="de">
   <div class="sum">
     <svg viewBox="0 0 88 88" aria-hidden="true"><rect x="14" y="38" width="60" height="44" rx="12" fill="#00a86b"/><path d="M28 40V28a16 16 0 0 1 32 0v12" fill="none" stroke="#00a86b" stroke-width="8" stroke-linecap="round"/><circle cx="44" cy="58" r="6" fill="#fff"/><rect x="41" y="60" width="6" height="12" rx="3" fill="#fff"/></svg>
-    <ul><li>Kein Konto, keine Registrierung</li><li>Keine Werbung, keine Analyse, kein Tracking</li><li>Kalender und Notizen bleiben auf deinem iPhone</li></ul>
+    <ul><li>Kein Konto, keine Registrierung</li><li>Keine Werbung, keine Analyse, kein Tracking</li><li>Dein Kalender und deine Notizen bleiben auf deinem iPhone</li></ul>
   </div>
-
   <h2>Datenschutzerklärung</h2>
   <p class="muted">Stand: 6. Dezember 2026</p>
-  <p>Notendar ist eine Kalender- und Notiz-App. Sie erhebt keine personenbezogenen Daten, überträgt sie nicht an eigene Server und verkauft sie nicht. Diese Seite erklärt, wie die App Informationen verwendet.</p>
+  <p>Notendar ist eine Kalender- und Notiz-App. Notendar erhebt keine personenbezogenen Daten von dir, überträgt sie nicht an eigene Server, verkauft sie nicht und gibt sie an niemanden weiter. Diese Erklärung beschreibt, welche Informationen die App wo und zu welchem Zweck verwendet.</p>
 
-  <h3>1. Speicherort deiner Daten</h3>
-  <p>Termine, Notizen, Anhänge, Bereiche und Einstellungen werden ausschließlich auf deinem Gerät gespeichert und durch den iOS-Datenschutz verschlüsselt. Gesperrte Notizen und Anhänge werden zusätzlich in der App mit AES-GCM verschlüsselt. Notendar betreibt keinen Server mit Zugriff auf diese Daten.</p>
+  <h3>1. Verantwortlicher</h3>
+  <p>Verantwortlich für diese App ist Kadir Atılgan. E-Mail: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a></p>
 
-  <h3>2. Berechtigungen</h3>
-  <ul>
-    <li><b>Kalender und Erinnerungen:</b> um deine iPhone-Kalender in Notendar anzuzeigen und zu exportieren. Die Daten bleiben auf dem Gerät.</li>
-    <li><b>Kontakte:</b> um Geburtstage anzuzeigen. Nur Name und Geburtstag werden auf dem Gerät gelesen.</li>
-    <li><b>Standort:</b> für Fahrzeit und Wetter, nur während der Nutzung. Der Standort wird nicht gespeichert.</li>
-    <li><b>Mikrofon und Spracherkennung:</b> für Sprachnotizen und Termine per Sprache; wenn möglich auf dem Gerät transkribiert.</li>
-    <li><b>Kamera und Fotos:</b> zum Scannen von Dokumenten und Anhängen von Bildern.</li>
-    <li><b>Face ID:</b> zum Sperren der App. Notendar hat keinen Zugriff auf Gesichtsdaten; die Prüfung übernimmt iOS.</li>
-  </ul>
+  <h3>2. Wo deine Daten gespeichert werden</h3>
+  <p>Deine Termine, Notizen, Anhänge und Sprachaufnahmen, Bereiche, Countdowns und Einstellungen werden ausschließlich auf deinem eigenen Gerät gespeichert und durch den iOS-Datenschutz verschlüsselt. Gesperrte Notizen und Anhänge werden in der App zusätzlich mit AES-GCM verschlüsselt. Deine PIN wird als nicht lesbarer Hashwert (PBKDF2) im iOS-Schlüsselbund gespeichert. Notendar hat keinen Server, der auf diese Daten zugreifen kann.</p>
 
-  <h3>3. Dienste von Apple</h3>
-  <p>Ist das Wetter aktiviert, werden dein Standort oder die Koordinaten der gewählten Stadt an Apple WeatherKit gesendet, um Vorhersagen abzurufen. Für die Fahrzeit werden Terminadresse und Standort an Apple Karten gesendet. Dafür gilt die Datenschutzrichtlinie von Apple (<a href="https://www.apple.com/de/legal/privacy/">apple.com/de/legal/privacy</a>). Notendar speichert diese Angaben nicht.</p>
+  <h3>3. Berechtigungen und ihre Zwecke</h3>
+  <p>Notendar fragt eine Berechtigung erst an, wenn du die zugehörige Funktion nutzt. Du kannst jede Berechtigung jederzeit in den iPhone-Einstellungen widerrufen.</p>
+  <ul><li><b>Kalender und Erinnerungen:</b> um deine iPhone-Kalender und Erinnerungen in Notendar anzuzeigen und, wenn du es möchtest, Termine zum Apple Kalender hinzuzufügen. Diese Daten bleiben auf deinem Gerät.</li><li><b>Kontakte:</b> um Geburtstage anzuzeigen. Nur Namen und Geburtstage werden auf deinem Gerät gelesen.</li><li><b>Standort (nur während der Nutzung der App):</b> um die Abfahrtszeit zu berechnen und das Wetter anzuzeigen. Dein letzter Standort für das Wetter wird nur auf deinem Gerät gespeichert.</li><li><b>Mikrofon und Spracherkennung:</b> für Sprachnotizen und das Hinzufügen von Terminen per Sprache. Sprache wird immer auf deinem Gerät in Text umgewandelt.</li><li><b>Kamera und Fotos:</b> um Dokumente zu scannen und Bilder zu Notizen hinzuzufügen.</li><li><b>Face ID:</b> um die App zu sperren. Die Prüfung übernimmt iOS; Notendar hat keinen Zugriff auf Gesichtsdaten.</li><li><b>Mitteilungen:</b> für Erinnerungen. Mitteilungen werden auf deinem Gerät geplant.</li></ul>
 
-  <h3>4. Käufe</h3>
-  <p>Abonnements von Notendar Pro werden vollständig über den Apple App Store abgewickelt. Notendar sieht keine Zahlungsdaten und erfährt von Apple nur, ob ein Abo aktiv ist.</p>
+  <h3>4. Dienste von Apple</h3>
+  <p>Einige Funktionen nutzen Dienste von Apple. Für diese Anfragen gilt die Datenschutzrichtlinie von Apple (<a href="https://www.apple.com/de/legal/privacy/">apple.com/de/legal/privacy</a>). Notendar speichert diese Informationen nicht.</p>
+  <ul><li><b>Apple WeatherKit:</b> Wenn das Wetter aktiviert ist, werden die Koordinaten deines Standorts oder der von dir gewählten Stadt an Apple gesendet, um Vorhersagen abzurufen.</li><li><b>Apple Karten:</b> Für die Fahrzeit und Adressvorschläge werden die Terminadresse, dein Suchtext und dein Standort an Apple gesendet.</li><li><b>Apple Intelligence:</b> Auf unterstützten Geräten wird Text, den du zum Hinzufügen eines Termins eingibst, auf deinem Gerät verarbeitet.</li><li><b>Siri, Widgets und Live-Aktivitäten:</b> Die dafür nötigen Informationen werden nur auf deinem Gerät zwischen der App und ihren Widgets geteilt.</li></ul>
 
-  <h3>5. Sicherungen und Teilen</h3>
-  <p>Exporte und verschlüsselte Sicherungsdateien entstehen nur auf deinen Wunsch und werden dort gespeichert, wo du es wählst. iPhone-Backups können je nach iOS-Einstellung von Apple in iCloud gespeichert werden.</p>
+  <h3>5. Käufe</h3>
+  <p>Abonnements von Notendar Pro werden vollständig über den Apple App Store abgewickelt. Notendar sieht deine Zahlungsdaten nie und erfährt von Apple nur, ob dein Abo aktiv ist.</p>
 
-  <h3>6. Kinder</h3>
+  <h3>6. Sicherungen und Export</h3>
+  <p>Exportierte Dateien und verschlüsselte Sicherungen werden nur auf deinen Wunsch erstellt und dort gespeichert, wo du es wählst. Deine iPhone-Backups können je nach deinen iOS-Einstellungen von Apple in iCloud gespeichert werden.</p>
+
+  <h3>7. Tracking und Werbung</h3>
+  <p>Notendar zeigt keine Werbung, analysiert deine Nutzung nicht, verfolgt dich nicht und enthält keine Analyse- oder Werbesoftware von Drittanbietern.</p>
+
+  <h3>8. Kinder</h3>
   <p>Notendar erhebt von niemandem personenbezogene Daten, auch nicht von Kindern.</p>
 
-  <h3>7. Deine Rechte und Kontakt</h3>
-  <p>Da deine Daten auf deinem Gerät liegen, kannst du sie jederzeit in der App oder durch Löschen der App entfernen. Fragen: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com)</p>
+  <h3>9. Deine Rechte</h3>
+  <p>Da Notendar keine Daten über dich speichert, bleiben alle deine Daten unter deiner Kontrolle. Du kannst sie jederzeit in der App oder durch Löschen der App entfernen. Bei Fragen zum Datenschutz kannst du uns schreiben, und du hast das Recht, dich bei der Datenschutz-Aufsichtsbehörde in deinem Land zu beschweren.</p>
+
+  <h3>10. Änderungen</h3>
+  <p>Wenn wir diese Erklärung ändern, veröffentlichen wir die aktualisierte Fassung mit neuem Datum auf dieser Seite.</p>
+
+  <h3>11. Kontakt</h3>
+  <p>Für Fragen und Anliegen: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com)</p>
 
   <h2>Support</h2>
   <div class="box">
-    <p><b>Schreib uns:</b> katechie@gmx.com. Antwort meist innerhalb von 2 Werktagen.</p>
-    <p><b>Abo verwalten oder kündigen:</b> iPhone-Einstellungen → dein Name → Abonnements → Notendar Pro, oder in der App: Alanlar (Bereiche) → Pro → Aboneliği yönet.</p>
-    <p><b>Kauf wird nicht angezeigt?</b> Auf dem Pro-Bildschirm „Satın alımları geri yükle" (Käufe wiederherstellen) tippen.</p>
-    <p><b>Kein Wetter?</b> In Ayarlar (Einstellungen) → Hava durumu (Wetter) die Standortfreigabe prüfen oder eine Stadt wählen.</p>
+    <p><b>Schreib uns:</b> <a href="mailto:katechie@gmx.com">katechie@gmx.com</a> (katechie@gmx.com). Wir antworten in der Regel innerhalb von 2 Werktagen.</p>
+    <p><b>Abo verwalten oder kündigen:</b> auf dem iPhone unter Einstellungen → dein Name → Abonnements → Notendar Pro oder in der App unter Bereiche → Pro → Abo verwalten.</p>
+    <p><b>Kauf wird nicht angezeigt?</b> Tippe auf dem Pro-Bildschirm auf „Käufe wiederherstellen“.</p>
+    <p><b>Kein Wetter?</b> Prüfe in der App unter Einstellungen → Wetter die Standortberechtigung oder wähle eine Stadt.</p>
   </div>
 </section>
 </main>
