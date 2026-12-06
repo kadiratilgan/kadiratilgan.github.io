@@ -69,7 +69,7 @@ p,li{color:var(--ink)}
   <p>Bu uygulamanın sorumlusu Kadir Atılgan'dır. E-posta: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a></p>
 
   <h3>2. Verilerin nerede saklanır</h3>
-  <p>Etkinliklerin, notların, ekler ve ses kayıtların, alanların, geri sayımların ve ayarların yalnızca kendi cihazında saklanır ve iOS veri koruması ile şifrelenir. Kilitli notlar ve ekler, uygulama içinde ayrıca AES-GCM ile şifrelenir. PIN kodun okunamaz bir özet (PBKDF2) olarak iOS Anahtar Zinciri'nde tutulur. Notendar'ın bu verilere erişebilen bir sunucusu yoktur.</p>
+  <p>Etkinliklerin, notların, ekler ve ses kayıtların, alanların, geri sayımların ve ayarların yalnızca kendi cihazında saklanır ve iOS veri koruması ile şifrelenir. Kilitli notlar ve ekler, uygulama içinde ayrıca AES-GCM ile şifrelenir. PIN kodun okunamaz bir özet (PBKDF2) olarak iOS Anahtar Zinciri'nde tutulur. Notendar'ın bu verilere erişebilen bir sunucusu yoktur. İsteğe bağlı iCloud yedeklemesi için 6. bölüme bak.</p>
 
   <h3>3. İzinler ve kullanım amaçları</h3>
   <p>Notendar bir izni ancak ilgili özelliği kullandığında ister. İzinleri istediğin an iPhone Ayarları'ndan geri alabilirsin.</p>
@@ -82,8 +82,8 @@ p,li{color:var(--ink)}
   <h3>5. Satın almalar</h3>
   <p>Notendar Pro aboneliği tamamen Apple App Store üzerinden işlenir. Notendar ödeme bilgilerini görmez; Apple'dan yalnızca aboneliğin etkin olup olmadığını öğrenir.</p>
 
-  <h3>6. Yedekler ve dışa aktarma</h3>
-  <p>Dışa aktarılan dosyalar ve şifreli yedekler yalnızca sen istediğinde oluşturulur ve senin seçtiğin yere kaydedilir. iPhone yedeklerin, iOS ayarlarına bağlı olarak Apple tarafından iCloud'da saklanabilir.</p>
+  <h3>6. iCloud yedekleme, yedekler ve dışa aktarma</h3>
+  <p>iCloud yedekleme açıksa (varsayılan), verilerin ve notlara eklediğin dosyalar senin özel iCloud alanına uçtan uca şifreli olarak yedeklenir. Şifre anahtarı iCloud Anahtar Zinciri'nde durur; Apple da Notendar da içeriği okuyamaz. Bu sayede telefon değiştirdiğinde ya da uygulamayı yeniden yüklediğinde verilerini geri alabilirsin. iCloud yedeklemeyi uygulamada Ayarlar → iCloud yedekleme bölümünden kapatabilirsin. Dışa aktarılan dosyalar ve parolalı yedekler yalnızca sen istediğinde oluşturulur ve senin seçtiğin yere kaydedilir. iPhone yedeklerin, iOS ayarlarına bağlı olarak Apple tarafından iCloud'da saklanabilir.</p>
 
   <h3>7. Takip ve reklam</h3>
   <p>Notendar reklam göstermez, kullanımını analiz etmez, seni takip etmez ve üçüncü taraf analiz ya da reklam yazılımı içermez.</p>
@@ -122,7 +122,7 @@ p,li{color:var(--ink)}
   <p>The controller for this app is Kadir Atılgan. Email: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a></p>
 
   <h3>2. Where your data is stored</h3>
-  <p>Your events, notes, attachments and voice recordings, spaces, countdowns and settings are stored only on your own device and encrypted by iOS data protection. Locked notes and attachments are additionally encrypted within the app using AES-GCM. Your PIN is kept in the iOS Keychain as an unreadable hash (PBKDF2). Notendar has no server that can access this data.</p>
+  <p>Your events, notes, attachments and voice recordings, spaces, countdowns and settings are stored only on your own device and encrypted by iOS data protection. Locked notes and attachments are additionally encrypted within the app using AES-GCM. Your PIN is kept in the iOS Keychain as an unreadable hash (PBKDF2). Notendar has no server that can access this data. For the optional iCloud backup, see section 6.</p>
 
   <h3>3. Permissions and their purposes</h3>
   <p>Notendar asks for a permission only when you use the related feature. You can withdraw any permission at any time in the iPhone Settings app.</p>
@@ -135,8 +135,8 @@ p,li{color:var(--ink)}
   <h3>5. Purchases</h3>
   <p>Notendar Pro subscriptions are processed entirely by the Apple App Store. Notendar never sees your payment details; it only learns from Apple whether your subscription is active.</p>
 
-  <h3>6. Backups and export</h3>
-  <p>Exported files and encrypted backups are created only when you request them and are saved where you choose. Your iPhone backups may be stored in iCloud by Apple, depending on your iOS settings.</p>
+  <h3>6. iCloud backup, backups and export</h3>
+  <p>If iCloud backup is on (the default), your data and the files you attach to notes are backed up end-to-end encrypted to your private iCloud storage. The encryption key is kept in iCloud Keychain; neither Apple nor Notendar can read the content. This lets you get your data back when you change phones or reinstall the app. You can turn iCloud backup off in the app under Settings → iCloud backup. Exported files and password-protected backups are created only when you request them and are saved where you choose. Your iPhone backups may be stored in iCloud by Apple, depending on your iOS settings.</p>
 
   <h3>7. Tracking and advertising</h3>
   <p>Notendar shows no ads, does not analyze your usage, does not track you and contains no third-party analytics or advertising software.</p>
@@ -175,7 +175,7 @@ p,li{color:var(--ink)}
   <p>Verantwortlich für diese App ist Kadir Atılgan. E-Mail: <a href="mailto:katechie@gmx.com">katechie@gmx.com</a></p>
 
   <h3>2. Wo deine Daten gespeichert werden</h3>
-  <p>Deine Termine, Notizen, Anhänge und Sprachaufnahmen, Bereiche, Countdowns und Einstellungen werden ausschließlich auf deinem eigenen Gerät gespeichert und durch den iOS-Datenschutz verschlüsselt. Gesperrte Notizen und Anhänge werden in der App zusätzlich mit AES-GCM verschlüsselt. Deine PIN wird als nicht lesbarer Hashwert (PBKDF2) im iOS-Schlüsselbund gespeichert. Notendar hat keinen Server, der auf diese Daten zugreifen kann.</p>
+  <p>Deine Termine, Notizen, Anhänge und Sprachaufnahmen, Bereiche, Countdowns und Einstellungen werden ausschließlich auf deinem eigenen Gerät gespeichert und durch den iOS-Datenschutz verschlüsselt. Gesperrte Notizen und Anhänge werden in der App zusätzlich mit AES-GCM verschlüsselt. Deine PIN wird als nicht lesbarer Hashwert (PBKDF2) im iOS-Schlüsselbund gespeichert. Notendar hat keinen Server, der auf diese Daten zugreifen kann. Zur optionalen iCloud-Sicherung siehe Abschnitt 6.</p>
 
   <h3>3. Berechtigungen und ihre Zwecke</h3>
   <p>Notendar fragt eine Berechtigung erst an, wenn du die zugehörige Funktion nutzt. Du kannst jede Berechtigung jederzeit in den iPhone-Einstellungen widerrufen.</p>
@@ -188,8 +188,8 @@ p,li{color:var(--ink)}
   <h3>5. Käufe</h3>
   <p>Abonnements von Notendar Pro werden vollständig über den Apple App Store abgewickelt. Notendar sieht deine Zahlungsdaten nie und erfährt von Apple nur, ob dein Abo aktiv ist.</p>
 
-  <h3>6. Sicherungen und Export</h3>
-  <p>Exportierte Dateien und verschlüsselte Sicherungen werden nur auf deinen Wunsch erstellt und dort gespeichert, wo du es wählst. Deine iPhone-Backups können je nach deinen iOS-Einstellungen von Apple in iCloud gespeichert werden.</p>
+  <h3>6. iCloud-Sicherung, Sicherungen und Export</h3>
+  <p>Ist die iCloud-Sicherung aktiv (Standard), werden deine Daten und die an Notizen angehängten Dateien Ende-zu-Ende-verschlüsselt in deinem privaten iCloud-Speicher gesichert. Der Schlüssel liegt im iCloud-Schlüsselbund; weder Apple noch Notendar können den Inhalt lesen. So bekommst du deine Daten zurück, wenn du dein Telefon wechselst oder die App neu installierst. Du kannst die iCloud-Sicherung in der App unter Einstellungen → iCloud-Sicherung ausschalten. Exportierte Dateien und passwortgeschützte Sicherungen werden nur auf deinen Wunsch erstellt und dort gespeichert, wo du es wählst. Deine iPhone-Backups können je nach deinen iOS-Einstellungen von Apple in iCloud gespeichert werden.</p>
 
   <h3>7. Tracking und Werbung</h3>
   <p>Notendar zeigt keine Werbung, analysiert deine Nutzung nicht, verfolgt dich nicht und enthält keine Analyse- oder Werbesoftware von Drittanbietern.</p>
